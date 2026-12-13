@@ -1,0 +1,17 @@
+{
+  "name": "ambike-dubhasha",
+  "owner": {
+    "name": "Rohan Ambike",
+    "url": "https://github.com/ambikerohan05-bot"
+  },
+  "metadata": {
+    "description": "Dubhasha – English-to-Marathi translation assistant for translators."
+  },
+  "plugins": [
+    {
+      "name": "dubhasha",
+      "source": "./",
+      "description": "English-to-Marathi translation assistant that learns your style, keeps your glossary, preserves layout and scores every draft."
+    }
+  ]
+}

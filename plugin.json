@@ -1,0 +1,22 @@
+{
+  "name": "dubhasha",
+  "version": "1.0.0",
+  "description": "Dubhasha (दुभाषा) – an English-to-Marathi translation assistant for any translator. Learns your style from your samples, keeps a growing glossary, translates books, legal and government documents, technical manuals and long reports with the original layout preserved, edits Marathi, and scores every draft against an 85–90% ready-to-use target.",
+  "author": {
+    "name": "Rohan Ambike"
+  },
+  "homepage": "https://github.com/ambikerohan05-bot",
+  "repository": "https://github.com/ambikerohan05-bot/dubhasha",
+  "license": "Apache-2.0",
+  "keywords": [
+    "marathi",
+    "translation",
+    "english-to-marathi",
+    "localization",
+    "legal-translation",
+    "technical-translation",
+    "glossary",
+    "translation-qa",
+    "editing"
+  ]
+}
