@@ -5,8 +5,9 @@ Directory submission fix.
 - Removed the five Python helper scripts from every skill. Their methods are now described
   in plain language in `references/working-methods.md` (segments, mechanical QA, glossary,
   style metrics, edit rate), and the skills, references, agent and README point to it.
-- Technical guide: the shell-variable placeholder example is now described in words.
-- Repository link in plugin.json matches the GitHub repository name.
+- Placeholder examples that contain a dollar sign (variables, numbered printf
+  placeholders) are now described in words, in the technical guide and layout references.
+- The repository link in the plugin manifest matches the repository name.
 
 ## 1.0.0 – 2026-12-13
 First release.

@@ -37,8 +37,8 @@ Default when unsure: **copyedit**, and say so.
 1. Load the style profile (and glossary for terminology). If there is no profile, infer
    the writer's patterns from the text itself (its majority usage) and keep to them –
    consistency with the writer, not with a standard Dubhasha prefers. Spelling rules from
-   marathi-conventions.md §B/§C apply at every level; §A items follow the writer.
-2. For a .docx, extract segments (working-methods.md §1), put the edited text in
+   `marathi-conventions.md` §B/§C apply at every level; §A items follow the writer.
+2. For a .docx, extract segments (`working-methods.md` §1), put the edited text in
    `target`, run mechanical QA (§2) only if there is an English source (pair it first),
    and apply the segments to produce the clean edited file – layout intact.
    For tracked changes, use the docx skill to write real Word revisions if the user asks for

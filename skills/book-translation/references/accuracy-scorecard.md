@@ -4,7 +4,7 @@
 with a light touch, with zero critical errors left. It is measured twice:
 
 - **Before delivery** – Dubhasha's own review (an estimate).
-- **After the translator edits** – the edit rate (working-methods.md §5) on draft vs final (the real number).
+- **After the translator edits** – the edit rate (`working-methods.md` §5) on draft vs final (the real number).
   Record both in `dubhasha-project-notes.md` so the estimate can be calibrated over time.
 
 ## Error categories

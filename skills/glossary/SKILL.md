@@ -56,7 +56,7 @@ approved/client hit exactly; check proposed hits with the translator if they are
 in the delivery notes for approval.
 
 **Build from an existing translation**: pair source and target
-(working-methods.md §1, pairing), extract consistent term pairs (same English term → same Marathi
+(`working-methods.md` §1, pairing), extract consistent term pairs (same English term → same Marathi
 in ≥ 2 places), show them in a table, add on approval with the file name as the source.
 
 **Maintain**: check the glossary (conflicts, empty rows); merge duplicates on approval;

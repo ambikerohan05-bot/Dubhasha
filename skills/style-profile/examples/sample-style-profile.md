@@ -3,7 +3,7 @@ profile: Sample translator – newspaper features
 translator: A.B. (fictional example)
 version: 3
 updated: 2026-12-01
-samples: [feature-1-en.docx / feature-1-mr.docx, feature-2-en.docx / feature-2-mr.docx, own-column.docx]
+samples: [`feature-1-en.docx` / `feature-1-mr.docx`, `feature-2-en.docx` / `feature-2-mr.docx`, `own-column.docx`]
 applies_to: [articles, books]
 ---
 

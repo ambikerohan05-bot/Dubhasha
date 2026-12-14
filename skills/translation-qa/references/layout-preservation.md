@@ -56,7 +56,7 @@ after each part.
 | **.pptx** | Translate text frames, tables and notes in place (keep runs and formatting as in the Word route); flag overflow where Marathi is longer. |
 | **.xlsx** | Translate only text cells; never touch formulas, numbers, dates or sheet names referenced by formulas. Keep column widths; flag wrapped cells. |
 | **Markdown / HTML / XML / DITA** | Translate text nodes only; keep tags, attributes (except human-readable `alt`, `title`), code blocks, inline code, links, anchors and front matter keys. |
-| **JSON / YAML / .po / .strings / XLIFF** | Translate values only; keep keys, placeholders (`{0}`, `%s`, `{{name}}`, `%1$s`), escape sequences and markup. Check length limits if given. |
+| **JSON / YAML / .po / .strings / XLIFF** | Translate values only; keep keys, placeholders (`{0}`, `%s`, `{{name}}`, numbered ones such as a percent sign, number and dollar sign before `s`), escape sequences and markup. Check length limits if given. |
 | **Plain text** | Keep line and paragraph breaks unless the profile allows restructuring. |
 
 ## File naming

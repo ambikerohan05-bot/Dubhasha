@@ -23,7 +23,7 @@ first (principles, project files, order of authority).
 1. **Set up the project files.** Find the translator's working folder (see core rules).
    Check for an existing `dubhasha-style-*.md`; if one exists, switch to Mode C unless they
    want a separate profile (client, book or genre). Create `dubhasha-glossary.csv`
-   (header row only; working-methods.md §3) and
+   (header row only; `working-methods.md` §3) and
    `dubhasha-project-notes.md` if missing.
 
 2. **Ask for samples** (one message, not a questionnaire). Use the checklist at the end of
@@ -34,7 +34,7 @@ first (principles, project files, order of authority).
    ask the critical five (core rules §4) in one AskUserQuestion, write a provisional
    profile (confidence: confirmed for answered items, unknown for the rest) and move on.
 
-3. **Measure.** Count the style metrics in working-methods.md §4 for the Marathi samples,
+3. **Measure.** Count the style metrics in `working-methods.md` §4 for the Marathi samples,
    with the English originals if there are any (keep pairs in matching order), and save
    them as `metrics.json`.
 
@@ -79,7 +79,7 @@ Trigger: the translator returns an edited version of a Dubhasha draft, gives cor
 in chat ("I never use ऑफिस"), or asks to update the profile.
 
 1. If an edited file is available, measure the edit rate of the Dubhasha draft against the
-   translator's final (working-methods.md §5) and write `edit-rate.md`.
+   translator's final (`working-methods.md` §5) and write `edit-rate.md`.
 2. Record the ready-to-use rate and character accuracy in `dubhasha-project-notes.md`
    under *Calibration log* (date, file, Dubhasha's pre-delivery estimate, measured rate).
 3. Group the recurring substitutions: (a) term choices → glossary candidates;

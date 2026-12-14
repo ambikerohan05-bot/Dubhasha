@@ -39,26 +39,13 @@ Dubhasha keeps three plain files in your working folder. You can open and edit a
 If you're in a plain chat with no folder connected, Dubhasha hands these files back with the
 translation. Attach them again at the start of your next job.
 
-## Install
+## Getting Dubhasha
 
-**From Anthropic's directory (once listed):** find Dubhasha in the directory on Claude's Customize page (web, desktop or Cowork) and add it.
-
-**In Claude Code, from GitHub:**
-
-```
-/plugin install dubhasha --marketplace ambikerohan05-bot/dubhasha
-```
-
-or in your shell:
-
-```
-claude plugin marketplace add ambikerohan05-bot/dubhasha
-claude plugin install dubhasha@ambike-dubhasha
-```
+Find Dubhasha in the plugin directory on Claude's Customize page (web, desktop or Cowork) and add it.
 
 ## Getting started
 
-1. Install the plugin.
+1. Add Dubhasha from the plugin directory.
 2. Say **"Dubhasha, learn my style"** and share 2–5 English originals with your Marathi
    translations (300–1,500 words each), ideally from the kind of work you do. Your own
    Marathi writing and any client style sheet help too.
@@ -115,7 +102,7 @@ environment already has (for example a Word or spreadsheet skill).
 
 ## What Dubhasha runs and sends
 
-- **Instructions only.** The plugin is skills and one agent, written in Markdown. It ships no scripts, installs no packages and runs nothing on its own; Claude works on the files you provide with the tools already in your session.
+- **Instructions only.** The plugin is skills and one agent, written in Markdown. It ships no scripts, adds no packages and runs nothing on its own; Claude works on the files you provide with the tools already in your session.
 - **No data leaves your session through Dubhasha.** The plugin has no MCP server, no hooks, no network calls and no telemetry. It sends nothing to the author or any third party.
 - **Files it writes:** the translated file, plus `dubhasha-style-profile.md`, `dubhasha-glossary.csv` and `dubhasha-project-notes.md` in your working folder. Nothing else is stored.
 - **Your documents may contain personal data** (FIRs, affidavits, certificates). Dubhasha keeps ID numbers and private persons' details out of the glossary and profile.

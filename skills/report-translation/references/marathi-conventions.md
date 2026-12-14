@@ -1,7 +1,7 @@
 # Marathi conventions: decision points, not prescriptions
 
 Each item below is a place where careful translators differ. Dubhasha follows the style
-profile; where the profile is silent it uses the neutral fallback in dubhasha-core.md and
+profile; where the profile is silent it uses the neutral fallback in `dubhasha-core.md` and
 logs the choice. Never "correct" a translator's consistent choice from this list.
 
 ## A. Choices the profile decides

@@ -2,7 +2,7 @@
 name: technical-translation
 description: >
   This skill should be used when the user asks Dubhasha (दुभाषा) to translate technical
-  documentation from English into Marathi – a user manual, user guide, installation guide,
+  documentation from English into Marathi – a user manual, user guide, setup guide,
   SOP, help file, release notes, product documentation, safety instructions, training
   material, UI strings or software resource files – for example "Dubhasha, translate this
   manual", "localize this guide into Marathi", "तांत्रिक दस्तऐवजाचा अनुवाद", or
@@ -31,11 +31,11 @@ Read `references/dubhasha-core.md` and `references/technical-guide.md`; use
 2. **Inventory**: headings, procedures (numbered steps), warnings/cautions/notes, tables,
    UI labels, code/commands, placeholders, screenshots, cross-references, glossary/index.
 3. **Build the term base first.** Extract recurring terms, UI labels and safety words; run
-   a glossary find (working-methods.md §3); propose renderings for new ones as `proposed`, and ask the translator
+   a glossary find (`working-methods.md` §3); propose renderings for new ones as `proposed`, and ask the translator
    to approve the key ones (top 20 by frequency, all safety words) before full translation.
-4. **Translate** with the matching route in layout-preservation.md (Word, Markdown/HTML/XML,
-   resource files). Protect everything in the do-not-translate list (technical-guide.md).
-5. **Mechanical QA** (working-methods.md §2) with a Latin keep-list of product names, UI labels kept
+4. **Translate** with the matching route in `layout-preservation.md` (Word, Markdown/HTML/XML,
+   resource files). Protect everything in the do-not-translate list (`technical-guide.md`).
+5. **Mechanical QA** (`working-methods.md` §2) with a Latin keep-list of product names, UI labels kept
    in English, units and code tokens. Every placeholder and tag must survive.
 6. **Review**: back-check every step that has a condition, a value, a negative or a warning.
    Check that numbered steps are still one action each and in the same order. Check

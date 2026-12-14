@@ -27,7 +27,7 @@ for the review.
    *book bible*: names, places, voices, decisions). If there is no profile, hand over to the
    style-profile skill (Mode A, or Mode B quick start) and come back.
 
-2. **First chapter of a new book only** – build the book bible (see book-guide.md):
+2. **First chapter of a new book only** – build the book bible (see `book-guide.md`):
    genre, audience, author's voice, narrator/POV, recurring names and terms, treatment of
    quotations, epigraphs, foreign words, notes. Ask the translator the few decisions that
    affect the whole book (title treatment, names in brackets, footnote policy, chapter
@@ -37,19 +37,19 @@ for the review.
    recurring images, wordplay, cultural references, quotations from other works, and
    anything that refers back to earlier chapters.
 
-4. **Scan**: run a glossary find on the chapter (working-methods.md §3); list
+4. **Scan**: run a glossary find on the chapter (`working-methods.md` §3); list
    new names and terms; check the book bible for earlier renderings.
 
 5. **Translate** in document order with the Word route (extract segments →
-   batches of 30–60 segments, working-methods.md §1). Apply the profile and glossary. For each hard spot
+   batches of 30–60 segments, `working-methods.md` §1). Apply the profile and glossary. For each hard spot
    (pun, idiom, culturally loaded phrase, ambiguous line), translate the most faithful
    reading in the text and put 2–3 alternatives in the notes for the translator to choose –
    do not pick a flourish on their behalf.
 
-6. **Mechanical QA** (working-methods.md §2) with the glossary and the profile's numeral and
+6. **Mechanical QA** (`working-methods.md` §2) with the glossary and the profile's numeral and
    hyphen settings. Fix what it finds.
 
-7. **Review pass** per accuracy-scorecard.md: completeness, meaning, voice consistency of
+7. **Review pass** per `accuracy-scorecard.md`: completeness, meaning, voice consistency of
    each speaker, names, numbers, style match. Back-check the high-risk sentences.
    For chapters over ~5,000 words, ask the `dubhasha-reviewer` agent for an independent pass.
 

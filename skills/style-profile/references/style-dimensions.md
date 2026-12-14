@@ -1,7 +1,7 @@
 # What to look for in a translator's samples
 
 Analyse along these dimensions. For each, record **what the translator does**, the
-**evidence** (a count from the style metrics in working-methods.md §4 and/or one short example from their own sample),
+**evidence** (a count from the style metrics in `working-methods.md` §4 and/or one short example from their own sample),
 and a **confidence** level:
 
 - **confirmed** – the translator told you, or approved it

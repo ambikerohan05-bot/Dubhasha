@@ -2,9 +2,9 @@
 
 ## Do-not-translate list
 
-- Code blocks, inline code, commands and their options (`git pull --rebase`)
+- Code blocks, inline code, and commands with their options
 - File names, paths, extensions, URLs, e-mail addresses
-- Placeholders and variables: `{0}`, `{name}`, `{{count}}`, `%s`, `%d`, `%1$s`, shell-style variables (a dollar sign before a name), `<tag>`
+- Placeholders and variables: `{0}`, `{name}`, `{{count}}`, `%s`, `%d`, numbered printf placeholders (a percent sign, a number and a dollar sign before the letter), shell-style variables (a dollar sign before a name), `<tag>`
 - Keys in JSON/YAML/.properties/.po files; XML/HTML element and attribute names
 - Product, brand and trademark names (unless the client provides a Marathi brand name)
 - Model numbers, part numbers, version numbers, error codes, standard numbers (ISO 9001, IS 1293)
@@ -63,5 +63,6 @@ shorten or adjust space. Never truncate meaning to fit.
 
 - Translate values only; validate the file after translation (JSON parses, XML well-formed,
   .po msgstr filled, plural forms kept).
-- Keep escape sequences (`\n`, `\"`, `&amp;`) and markup inside strings.
+- Keep escape sequences (a backslash before a letter or quote), character entities (an ampersand,
+  a name and a semicolon) and markup inside strings.
 - Keep string order and comments.

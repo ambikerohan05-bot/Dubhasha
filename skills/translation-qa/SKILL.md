@@ -24,12 +24,12 @@ Read `references/dubhasha-core.md` and `references/accuracy-scorecard.md` first.
 1. **Get the pair into segments.**
    - Dubhasha job: use the job's `segments.json`.
    - Two Word files with the same layout: pair them into `qa.segments.json`
-     (working-methods.md §1). If the paragraph counts differ, align manually (by headings and numbering)
+     (`working-methods.md` §1). If the paragraph counts differ, align manually (by headings and numbering)
      and write the segments JSON yourself.
    - PDF/text: extract both and align by paragraph; note any paragraph with no counterpart.
-2. **Mechanical checks** (working-methods.md §2) with the glossary and the profile's numeral,
+2. **Mechanical checks** (`working-methods.md` §2) with the glossary and the profile's numeral,
    hyphen and Latin keep-list settings; write `qa-mechanical.md`.
-3. **Review every segment** with the method in accuracy-scorecard.md (completeness,
+3. **Review every segment** with the method in `accuracy-scorecard.md` (completeness,
    meaning, numbers, terminology, language, style match, layout). Record each issue:
    segment id/location, category, severity, source extract, target extract, suggested fix.
    Treat mechanical flags as leads – confirm or dismiss each.
@@ -38,7 +38,7 @@ Read `references/dubhasha-core.md` and `references/accuracy-scorecard.md` first.
    duplicates; where you and the reviewer disagree on severity, take the higher and note it).
 5. **Score**: readiness %, counts by severity and category, penalty per 1,000 words.
 6. **Deliver**:
-   - Scorecard in chat (format in accuracy-scorecard.md) + the 5 most important issues.
+   - Scorecard in chat (format in `accuracy-scorecard.md`) + the 5 most important issues.
    - Full issue list as a file the translator can work through (a spreadsheet if there are
      many issues: columns location, category, severity, source, target, suggestion, status).
    - If the user asked for fixes too: a corrected file in the original format with fixes
@@ -47,7 +47,7 @@ Read `references/dubhasha-core.md` and `references/accuracy-scorecard.md` first.
 ## B. Measure the translator's edits (calibration)
 
 When the translator shares their final version of a Dubhasha draft:
-1. Measure the edit rate of the draft against the final (working-methods.md §5) and write
+1. Measure the edit rate of the draft against the final (`working-methods.md` §5) and write
    `edit-rate.md`.
 2. Report the ready-to-use rate and character accuracy plainly, next to Dubhasha's
    pre-delivery estimate for that job (from project notes), and log both in
