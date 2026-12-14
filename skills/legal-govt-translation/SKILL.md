@@ -40,7 +40,8 @@ Read `references/dubhasha-core.md` and `references/legal-guide.md` first; use
    with the project's fixed mapping (glossary) and back-check every one.
 5. **Statutes are cited as written**: never convert IPC to BNS, CrPC to BNSS or the Evidence
    Act to BSA (or the reverse). Translate the Act's name with its established Marathi name if
-   one exists in the glossary or the authoritative text; otherwise translate and keep the English
+   one exists in the glossary or in the official Marathi text of the Act that the translator
+   or client has provided; otherwise translate and keep the English
    name in brackets at first use.
 6. **Nothing invented**: illegible text is marked अवाचनीय in square brackets; seals, stamps, signatures,
    handwriting → bracketed descriptions per the profile (defaults in `legal-guide.md`).
@@ -57,9 +58,10 @@ Read `references/dubhasha-core.md` and `references/legal-guide.md` first; use
 2. **Inventory the document**: type, issuing authority, date, parties, all identifiers,
    section citations, tables, stamps, seals and signatures, handwritten parts, annexures.
    Put the inventory in the job notes – the QA pass checks against it.
-3. **Terminology**: run a glossary find (`working-methods.md` §3); for terms not in the glossary, use the Marathi used
-   in authoritative or official sources for that domain (see `legal-guide.md`) and add them as
-   `proposed` with the source noted.
+3. **Terminology**: run a glossary find (`working-methods.md` §3); for terms not in the
+   glossary, follow the order of terminology sources in `legal-guide.md`, using the
+   reference material the translator or client has provided, and add new terms as
+   `proposed` with their source noted.
 4. **Translate** with the Word route (or the PDF or scan route). Keep every blank line, dotted
    line and field label.
 5. **QA**: mechanical QA (`working-methods.md` §2: numbers, tags, glossary); then the full review pass. Back-check

@@ -13,8 +13,9 @@
 Record the source of each new term in the glossary `source` column. If sources disagree,
 follow the highest one and note the alternative.
 
-Verify every term against a current source when possible; do not rely on memory for
-official terminology.
+Check each term against the reference material the translator or client has provided;
+do not rely on memory for official terminology. Where no such material is at hand, mark
+the term `proposed` and ask the translator to confirm it.
 
 ## Criminal-law citations
 
