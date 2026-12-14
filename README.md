@@ -39,19 +39,14 @@ Dubhasha keeps three plain files in your working folder. You can open and edit a
 If you're in a plain chat with no folder connected, Dubhasha hands these files back with the
 translation. Attach them again at the start of your next job.
 
-## Getting Dubhasha
-
-Find Dubhasha in the plugin directory on Claude's Customize page (web, desktop or Cowork) and add it.
-
 ## Getting started
 
-1. Add Dubhasha from the plugin directory.
-2. Say **"Dubhasha, learn my style"** and share 2–5 English originals with your Marathi
+1. Say **"Dubhasha, learn my style"** and share 2–5 English originals with your Marathi
    translations (300–1,500 words each), ideally from the kind of work you do. Your own
    Marathi writing and any client style sheet help too.
-3. Answer the few questions it asks about anything your samples leave unclear.
-4. Give it a job: "Dubhasha, translate this report", attaching the file.
-5. When you have edited the draft, share your final version. Dubhasha measures how much you
+2. Answer the few questions it asks about anything your samples leave unclear.
+3. Give it a job: "Dubhasha, translate this report", attaching the file.
+4. When you have edited the draft, share your final version. Dubhasha measures how much you
    changed and suggests profile and glossary updates, so the next draft needs fewer edits.
 
 No samples yet? Dubhasha asks five quick questions (numerals, loanwords vs Marathi
@@ -102,8 +97,8 @@ environment already has (for example a Word or spreadsheet skill).
 
 ## What Dubhasha runs and sends
 
-- **Instructions only.** The plugin is skills and one agent, written in Markdown. It ships no scripts, adds no packages and runs nothing on its own; Claude works on the files you provide with the tools already in your session.
-- **No data leaves your session through Dubhasha.** The plugin has no MCP server, no hooks, no network calls and no telemetry. It sends nothing to the author or any third party.
+- **Instructions only.** The plugin is skills and one agent, written in Markdown. It ships no scripts and runs nothing on its own; Claude works on the files you provide with the tools already in your session.
+- **No data leaves your session through Dubhasha.** The plugin makes no network calls and has no telemetry. It sends nothing to the author or any third party.
 - **Files it writes:** the translated file, plus `dubhasha-style-profile.md`, `dubhasha-glossary.csv` and `dubhasha-project-notes.md` in your working folder. Nothing else is stored.
 - **Your documents may contain personal data** (FIRs, affidavits, certificates). Dubhasha keeps ID numbers and private persons' details out of the glossary and profile.
 
