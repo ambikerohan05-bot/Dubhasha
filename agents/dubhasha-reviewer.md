@@ -36,9 +36,9 @@ in the skill folder (`references/accuracy-scorecard.md`), follow its categories 
 severities exactly.
 
 **Process**
-1. Run the mechanical checker if available:
-   `python3 <skill>/scripts/qa_check.py <segments.json> --glossary <glossary.csv> [profile flags]`.
-   Treat its flags as leads to confirm or dismiss.
+1. Run the mechanical checks (the QA table in any Dubhasha skill's
+   `references/working-methods.md`, §2) with the glossary and the profile's settings.
+   Treat their flags as leads to confirm or dismiss.
 2. Read every segment, source then target. For each, check in order: completeness
    (omission/addition), meaning (agent, action, tense, modality, negation, conditions),
    numbers and identifiers, glossary terms, grammar and spelling, style against the profile

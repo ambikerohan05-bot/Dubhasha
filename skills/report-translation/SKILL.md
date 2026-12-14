@@ -8,7 +8,7 @@ description: >
   annexures or a table of contents – for example "Dubhasha, translate this report",
   "अहवालाचा अनुवाद", "translate this 80-page report keeping the format".
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Dubhasha – long reports with layout preserved
@@ -32,7 +32,7 @@ Read `references/dubhasha-core.md` and `references/report-guide.md`; use
 3. **Term base before translation**:
    - Translate the list of abbreviations and the glossary section of the report first.
    - Extract recurring terms (top 40–60 by frequency) and all organisation/programme/scheme
-     names; run `glossary.py find`; propose renderings for the rest; get the translator's
+     names; run a glossary find (working-methods.md §3); propose renderings for the rest; get the translator's
      approval on the key ones.
    - Settle how to treat names of schemes, ministries, committees and reports (translated,
      transliterated, English in brackets) – official Marathi names where they exist.
@@ -40,7 +40,7 @@ Read `references/dubhasha-core.md` and `references/report-guide.md`; use
    For very long reports, tell the translator the plan and deliver the first section as a
    sample before continuing, so they can redirect early.
 5. **Translate section by section** with the Word route. After each section run
-   `qa_check.py` and fix issues before moving on. Keep a running list of new terms.
+   mechanical QA (working-methods.md §2) and fix issues before moving on. Keep a running list of new terms.
 6. **Cross-document consistency**: executive summary vs body figures; table headers vs text
    references; captions vs list of figures; cross-references ("Table 4.2", "Annexure B").
 7. **Review** per the scorecard; for reports over ~5,000 words, ask the `dubhasha-reviewer`

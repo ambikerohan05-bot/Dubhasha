@@ -9,7 +9,7 @@ description: >
   translation", "BNS / BNSS document in Marathi", or asks for a Marathi version that must
   match the original exactly.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Dubhasha – legal and government documents
@@ -56,12 +56,12 @@ Read `references/dubhasha-core.md` and `references/legal-guide.md` first; use
 2. **Inventory the document**: type, issuing authority, date, parties, all identifiers,
    section citations, tables, stamps/seals/signatures, handwritten parts, annexures.
    Put the inventory in the job notes – the QA pass checks against it.
-3. **Terminology**: `glossary.py find`; for terms not in the glossary, use the Marathi used
+3. **Terminology**: run a glossary find (working-methods.md §3); for terms not in the glossary, use the Marathi used
    in authoritative or official sources for that domain (see legal-guide.md) and add them as
    `proposed` with the source noted.
 4. **Translate** with the Word route (or the PDF/scan route). Keep every blank line, dotted
    line and field label.
-5. **QA**: `qa_check.py` (numbers, tags, glossary); then the full review pass. Back-check
+5. **QA**: mechanical QA (working-methods.md §2: numbers, tags, glossary); then the full review pass. Back-check
    100% of operative clauses, orders, charges, sections, dates and amounts.
 6. **Independent review**: always ask the `dubhasha-reviewer` agent for a pass on legal
    and official documents (it compares source and target without seeing the drafting).

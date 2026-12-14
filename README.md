@@ -99,22 +99,23 @@ mirrored for Devanagari, so the text renders correctly. PDFs, PowerPoint, Excel,
 HTML and resource files have their own routes. Scanned documents are OCR'd, and illegible
 text is marked, never guessed.
 
-## Helper scripts (inside the skills)
+## Working methods (inside the skills)
 
-| Script | Purpose |
+Dubhasha ships no scripts or code. Each skill carries `references/working-methods.md`, which
+describes five methods in plain language; Claude carries them out with the tools your
+environment already has (for example a Word or spreadsheet skill).
+
+| Method | Purpose |
 |---|---|
-| `docx_segments.py` | Extract / merge / apply translations in Word files without touching layout; pair a source and an existing translation |
-| `qa_check.py` | Mechanical QA: empty or untranslated segments, numbers, tags, URLs, glossary terms, consistency, length, punctuation, Unicode forms |
-| `glossary.py` | Create, add, approve, find terms in a source, check conflicts, export to Excel |
-| `style_metrics.py` | Measurable style evidence from your samples |
-| `edit_rate.py` | Draft vs your final: ready-to-use rate, character accuracy, recurring substitutions |
-
-Requirements: Python 3 with `python-docx` (and `openpyxl` for Excel export).
+| Segments | Extract, translate and apply text in Word files without touching layout; pair a source with an existing translation |
+| Mechanical QA | Empty or untranslated segments, numbers, tags, URLs, glossary terms, consistency, length, punctuation, Unicode forms |
+| Glossary | Create, add, approve, find terms in a source, check conflicts, export to Excel |
+| Style metrics | Measurable style evidence from your samples |
+| Edit rate | Draft vs your final: ready-to-use rate, character accuracy, recurring substitutions |
 
 ## What Dubhasha runs and sends
 
-- **Local Python scripts only.** The skills run the five helper scripts listed above, inside your Claude session, on files you provide.
-- **Two Python packages.** If they are missing, Claude installs `python-docx` (Word files) and `openpyxl` (Excel export) from PyPI with `pip`.
+- **Instructions only.** The plugin is skills and one agent, written in Markdown. It ships no scripts, installs no packages and runs nothing on its own; Claude works on the files you provide with the tools already in your session.
 - **No data leaves your session through Dubhasha.** The plugin has no MCP server, no hooks, no network calls and no telemetry. It sends nothing to the author or any third party.
 - **Files it writes:** the translated file, plus `dubhasha-style-profile.md`, `dubhasha-glossary.csv` and `dubhasha-project-notes.md` in your working folder. Nothing else is stored.
 - **Your documents may contain personal data** (FIRs, affidavits, certificates). Dubhasha keeps ID numbers and private persons' details out of the glossary and profile.

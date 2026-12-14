@@ -7,7 +7,7 @@ description: >
   is this translation", "score this draft", "तपासणी कर" – or to measure how much a
   translator changed a Dubhasha draft ("here's my final version, how much did I change?").
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Dubhasha – translation QA and accuracy score
@@ -23,12 +23,12 @@ Read `references/dubhasha-core.md` and `references/accuracy-scorecard.md` first.
 
 1. **Get the pair into segments.**
    - Dubhasha job: use the job's `segments.json`.
-   - Two Word files with the same layout: `python3 scripts/docx_segments.py pair SOURCE.docx TARGET.docx qa.segments.json`.
-     If it warns that paragraph counts differ, align manually (by headings and numbering)
+   - Two Word files with the same layout: pair them into `qa.segments.json`
+     (working-methods.md §1). If the paragraph counts differ, align manually (by headings and numbering)
      and write the segments JSON yourself.
    - PDF/text: extract both and align by paragraph; note any paragraph with no counterpart.
-2. **Mechanical checks**:
-   `python3 scripts/qa_check.py qa.segments.json --glossary dubhasha-glossary.csv --numerals <profile> [--no-hyphens] [--keep-latin "..."] --report qa-mechanical.md`
+2. **Mechanical checks** (working-methods.md §2) with the glossary and the profile's numeral,
+   hyphen and Latin keep-list settings; write `qa-mechanical.md`.
 3. **Review every segment** with the method in accuracy-scorecard.md (completeness,
    meaning, numbers, terminology, language, style match, layout). Record each issue:
    segment id/location, category, severity, source extract, target extract, suggested fix.
@@ -47,7 +47,8 @@ Read `references/dubhasha-core.md` and `references/accuracy-scorecard.md` first.
 ## B. Measure the translator's edits (calibration)
 
 When the translator shares their final version of a Dubhasha draft:
-1. `python3 scripts/edit_rate.py <draft> <final> --report edit-rate.md`
+1. Measure the edit rate of the draft against the final (working-methods.md §5) and write
+   `edit-rate.md`.
 2. Report the ready-to-use rate and character accuracy plainly, next to Dubhasha's
    pre-delivery estimate for that job (from project notes), and log both in
    `dubhasha-project-notes.md` under *Calibration log*.

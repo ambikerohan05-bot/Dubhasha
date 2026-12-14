@@ -9,7 +9,7 @@ description: >
   job starts and no style profile exists yet, and when the translator returns an edited
   draft so Dubhasha can measure the edit rate and propose profile updates.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Dubhasha – learn and maintain the translator's style
@@ -23,7 +23,7 @@ first (principles, project files, order of authority).
 1. **Set up the project files.** Find the translator's working folder (see core rules).
    Check for an existing `dubhasha-style-*.md`; if one exists, switch to Mode C unless they
    want a separate profile (client, book or genre). Create `dubhasha-glossary.csv`
-   (`python3 scripts/glossary.py init dubhasha-glossary.csv`) and
+   (header row only; working-methods.md §3) and
    `dubhasha-project-notes.md` if missing.
 
 2. **Ask for samples** (one message, not a questionnaire). Use the checklist at the end of
@@ -34,9 +34,9 @@ first (principles, project files, order of authority).
    ask the critical five (core rules §4) in one AskUserQuestion, write a provisional
    profile (confidence: confirmed for answered items, unknown for the rest) and move on.
 
-3. **Measure.** Run
-   `python3 scripts/style_metrics.py <marathi samples> --source <english originals> --json metrics.json`
-   (omit `--source` if there are no originals). Keep pairs in matching order.
+3. **Measure.** Count the style metrics in working-methods.md §4 for the Marathi samples,
+   with the English originals if there are any (keep pairs in matching order), and save
+   them as `metrics.json`.
 
 4. **Read closely.** Go through the samples against every dimension in
    `references/style-dimensions.md`. For parallel pairs, align a few paragraphs and note
@@ -56,10 +56,9 @@ first (principles, project files, order of authority).
    judge it. Keep it short; terms go to the glossary instead.
 
 8. **Seed the glossary.** From the parallel pairs, list domain terms the translator rendered
-   consistently, and add them with
-   `python3 scripts/glossary.py add dubhasha-glossary.csv "<en>" "<mr>" --domain <d> --status approved --source "<sample file>"`
-   only after showing the list and getting a yes (they come from the translator's own work,
-   so a single yes for the list is enough). Unclear ones go in as `--status proposed`.
+   consistently, and add them to the glossary as `approved`, with the sample file as the
+   source, only after showing the list and getting a yes (they come from the translator's own work,
+   so a single yes for the list is enough). Unclear ones go in as `proposed`.
 
 9. **Calibrate.** Offer a short test: translate ~150–250 words of a new passage they choose,
    using the profile, and ask them to mark what does not sound like them. Turn each
@@ -79,8 +78,8 @@ translation skill the user asked for.
 Trigger: the translator returns an edited version of a Dubhasha draft, gives corrections
 in chat ("I never use ऑफिस"), or asks to update the profile.
 
-1. If an edited file is available, run
-   `python3 scripts/edit_rate.py <dubhasha draft> <translator's final> --report edit-rate.md`.
+1. If an edited file is available, measure the edit rate of the Dubhasha draft against the
+   translator's final (working-methods.md §5) and write `edit-rate.md`.
 2. Record the ready-to-use rate and character accuracy in `dubhasha-project-notes.md`
    under *Calibration log* (date, file, Dubhasha's pre-delivery estimate, measured rate).
 3. Group the recurring substitutions: (a) term choices → glossary candidates;
@@ -113,6 +112,4 @@ the translator's own profile for that client's jobs.
 - `references/profile-template.md` – profile format and update rules
 - `references/marathi-conventions.md` – the decision points a profile can settle
 - `examples/sample-style-profile.md` – a filled-in profile for a fictional translator
-- `scripts/style_metrics.py` – measurable evidence from samples
-- `scripts/edit_rate.py` – draft vs final comparison and recurring substitutions
-- `scripts/glossary.py` – create and seed the project glossary
+- `references/working-methods.md` – style metrics (§4), edit rate (§5) and the glossary file (§3)

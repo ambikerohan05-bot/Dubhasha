@@ -7,7 +7,7 @@ description: >
   translation", "शुद्धलेखन तपास", "हे मराठी सुधार", "make this read better but keep my
   style", or "align this to my style profile", with or without the English source.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Dubhasha – Marathi editing in the writer's own voice
@@ -38,9 +38,9 @@ Default when unsure: **copyedit**, and say so.
    the writer's patterns from the text itself (its majority usage) and keep to them –
    consistency with the writer, not with a standard Dubhasha prefers. Spelling rules from
    marathi-conventions.md §B/§C apply at every level; §A items follow the writer.
-2. For a .docx, extract segments (`docx_segments.py extract`), put the edited text in
-   `target`, run `qa_check.py` only if there is an English source (pair it first with
-   `docx_segments.py pair`), and `apply` to produce the clean edited file – layout intact.
+2. For a .docx, extract segments (working-methods.md §1), put the edited text in
+   `target`, run mechanical QA (§2) only if there is an English source (pair it first),
+   and apply the segments to produce the clean edited file – layout intact.
    For tracked changes, use the docx skill to write real Word revisions if the user asks for
    tracked changes.
 3. Separate **corrections** (errors – applied) from **suggestions** (taste, clarity,

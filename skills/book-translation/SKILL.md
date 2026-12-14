@@ -7,7 +7,7 @@ description: >
   chapter in my style", "पुस्तकाचा अनुवाद कर", "continue the book translation", or
   "translate this chapter into Marathi" in a project that has a Dubhasha style profile.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Dubhasha – book and long-form translation
@@ -37,23 +37,23 @@ for the review.
    recurring images, wordplay, cultural references, quotations from other works, and
    anything that refers back to earlier chapters.
 
-4. **Scan**: `python3 scripts/glossary.py find dubhasha-glossary.csv <chapter file>`; list
+4. **Scan**: run a glossary find on the chapter (working-methods.md §3); list
    new names and terms; check the book bible for earlier renderings.
 
-5. **Translate** in document order with the Word route (`docx_segments.py extract` →
-   batches of 30–60 segments → `merge`). Apply the profile and glossary. For each hard spot
+5. **Translate** in document order with the Word route (extract segments →
+   batches of 30–60 segments, working-methods.md §1). Apply the profile and glossary. For each hard spot
    (pun, idiom, culturally loaded phrase, ambiguous line), translate the most faithful
    reading in the text and put 2–3 alternatives in the notes for the translator to choose –
    do not pick a flourish on their behalf.
 
-6. **Mechanical QA**: `python3 scripts/qa_check.py <segments> --glossary dubhasha-glossary.csv`
-   plus the profile's `--numerals` / `--no-hyphens` settings. Fix what it finds.
+6. **Mechanical QA** (working-methods.md §2) with the glossary and the profile's numeral and
+   hyphen settings. Fix what it finds.
 
 7. **Review pass** per accuracy-scorecard.md: completeness, meaning, voice consistency of
    each speaker, names, numbers, style match. Back-check the high-risk sentences.
    For chapters over ~5,000 words, ask the `dubhasha-reviewer` agent for an independent pass.
 
-8. **Apply and deliver**: `docx_segments.py apply` → `<name> (मराठी).docx`. In chat: the
+8. **Apply and deliver**: apply the segments to a copy of the source → `<name> (मराठी).docx`. In chat: the
    scorecard, then short notes: alternatives offered, assumptions, source slips found
    (translated as written, flagged), open queries for author/publisher.
 

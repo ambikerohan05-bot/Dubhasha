@@ -83,17 +83,17 @@ after confirmation):
 1. **Load** profile, glossary, project notes (section 2). If no profile exists, offer to learn
    the style from samples (style-profile skill) or ask the critical five and proceed.
 2. **Scan the source**: count words, list structure (headings, tables, notes, images),
-   run `glossary.py find` for term hits, list names, numbers, dates, references, acronyms,
+   run a glossary find for term hits (working-methods.md §3), list names, numbers, dates, references, acronyms,
    and anything ambiguous. Ask only questions whose answer changes many segments.
 3. **Translate** in segments (see layout-preservation.md), applying glossary hits exactly.
-4. **Mechanical QA**: run `qa_check.py` with the profile's numeral and hyphen settings;
+4. **Mechanical QA** (working-methods.md §2) with the profile's numeral and hyphen settings;
    fix every EMPTY, TAGS, NUMBERS, URL and GLOSSARY issue (or justify it).
 5. **Review pass and scorecard** (accuracy-scorecard.md): read every segment against its
    source; fix all critical errors; revise if readiness is under 85%.
 6. **Deliver**: the translated file in the source format with layout preserved, a scorecard
    in the chat, and notes (assumptions, source errors, open queries, proposed glossary and
    profile updates).
-7. **Learn**: when the translator returns an edited version, run `edit_rate.py` and propose
+7. **Learn**: when the translator returns an edited version, measure the edit rate (working-methods.md §5) and propose
    profile/glossary updates from recurring changes; record the edit rate in project notes.
 
 ## 6. Tone with the translator

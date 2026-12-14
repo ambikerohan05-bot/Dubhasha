@@ -4,7 +4,7 @@
 with a light touch, with zero critical errors left. It is measured twice:
 
 - **Before delivery** – Dubhasha's own review (an estimate).
-- **After the translator edits** – `edit_rate.py` on draft vs final (the real number).
+- **After the translator edits** – the edit rate (working-methods.md §5) on draft vs final (the real number).
   Record both in `dubhasha-project-notes.md` so the estimate can be calibrated over time.
 
 ## Error categories
@@ -82,4 +82,4 @@ uncertain name spellings, illegible source, and any segment where Dubhasha chose
 two plausible readings.
 
 Be candid: the pre-delivery score is Dubhasha grading its own work. Say so once in the
-notes, and ask the translator to share the edited final so `edit_rate.py` can measure it.
+notes, and ask the translator to share the edited final so the edit rate can be measured.

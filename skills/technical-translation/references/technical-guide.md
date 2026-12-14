@@ -4,7 +4,7 @@
 
 - Code blocks, inline code, commands and their options (`git pull --rebase`)
 - File names, paths, extensions, URLs, e-mail addresses
-- Placeholders and variables: `{0}`, `{name}`, `{{count}}`, `%s`, `%d`, `%1$s`, `$VAR`, `<tag>`
+- Placeholders and variables: `{0}`, `{name}`, `{{count}}`, `%s`, `%d`, `%1$s`, shell-style variables (a dollar sign before a name), `<tag>`
 - Keys in JSON/YAML/.properties/.po files; XML/HTML element and attribute names
 - Product, brand and trademark names (unless the client provides a Marathi brand name)
 - Model numbers, part numbers, version numbers, error codes, standard numbers (ISO 9001, IS 1293)
