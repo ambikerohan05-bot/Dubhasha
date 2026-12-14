@@ -3,12 +3,12 @@
 ## Sources of terminology (in order)
 
 1. Client/department glossary or a Marathi version of the same document series.
-2. **Authoritative Marathi texts** of the Act or rules concerned, where they exist (the
-   Government of India publishes authoritative regional-language texts of some central Acts;
-   Maharashtra publishes Marathi texts of state Acts, rules, GRs and forms).
-3. Glossaries and terminology publications of the Bhasha Sanchalanalaya (Directorate of
-   Languages), Government of Maharashtra, and the Marathi used in recent official documents
-   of the same department.
+2. **Official Marathi texts** of the Act or rules concerned, when the translator or client
+   provides them (official Marathi texts exist for some central Acts and for many state Acts,
+   rules, GRs and forms).
+3. Terminology lists of the Bhasha Sanchalanalaya (Directorate of Languages), Government of
+   Maharashtra, and the Marathi used in recent official documents of the same department,
+   when the translator or client provides them.
 4. The translator's approved glossary.
 Record the source of each new term in the glossary `source` column. If sources disagree,
 follow the highest one and note the alternative.
